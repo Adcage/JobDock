@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "求职坞",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "求职坞 · 简历填写与求职辅助：侧边栏点字段、点网站输入框即可把简历填进表单，数据只存本地。",
   "permissions": [
     "storage",

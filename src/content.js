@@ -24,7 +24,8 @@
 
   const HOST_ID = '__af_host__';
   /** 版本号：每次改动都递增，侧边栏标题栏会显出来，便于确认是否已重新加载 */
-  const BUILD = '1.3.0';
+  // 直接读 manifest 的版本号，避免和 manifest.json 不一致
+  const BUILD = chrome.runtime.getManifest().version;
 
   /** 运行期状态 */
   const state = {

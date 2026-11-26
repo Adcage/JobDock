@@ -2,6 +2,18 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循语义化版本。
 
+## [1.5.2] - 2026-11-26
+
+### 修复
+
+- 侧边栏标题栏的版本号改为**直接读取 manifest**，之前是写死的常量，会显示过期的 `v1.3.0`
+
+### 新增
+
+- README 加入三张界面截图（`assets/`）
+- `tests/tools/shots-docs.mjs`：一键生成 README 截图
+- `tests/pages/demo-form.html`：截图用的示例网申表单
+
 ## [1.5.1] - 2026-11-23
 
 ### 修复

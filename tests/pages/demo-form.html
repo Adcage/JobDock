@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>示例招聘 · 网申表单（截图用）</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 13px/1.7 "Microsoft YaHei", system-ui, sans-serif;
+    color: #1f2937;
+    background: #f1f5f9;
+  }
+  .topbar {
+    height: 52px;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    padding: 0 28px;
+    gap: 10px;
+  }
+  .logo {
+    width: 24px; height: 24px; border-radius: 6px;
+    background: linear-gradient(145deg, #0ea5e9, #2563eb);
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700;
+  }
+  .brand { font-weight: 600; font-size: 14px; }
+  .crumb { color: #94a3b8; font-size: 12px; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 22px 24px 60px; }
+  .page-title { font-size: 17px; font-weight: 600; margin: 0 0 4px; }
+  .page-sub { color: #64748b; font-size: 12px; margin: 0 0 18px; }
+  fieldset {
+    background: #fff; border: 1px solid #e5e7eb; border-radius: 10px;
+    margin: 0 0 16px; padding: 14px 20px 18px;
+  }
+  legend { font-weight: 600; color: #334155; padding: 0 6px; font-size: 13px; }
+  .row { display: flex; gap: 16px; margin: 10px 0; }
+  .f { flex: 1 1 0; min-width: 0; }
+  .f > label { display: block; font-size: 11.5px; color: #64748b; margin-bottom: 3px; }
+  .req::after { content: ' *'; color: #dc2626; }
+  input, select, textarea {
+    width: 100%; font: inherit; font-size: 12.5px; color: #1f2937;
+    background: #fbfdff; border: 1px solid #e2e8f0; border-radius: 6px;
+    padding: 5px 9px; outline: none;
+  }
+  input, select { height: 31px; }
+  textarea { min-height: 58px; resize: none; }
+  .focus { border-color: #93c5fd; box-shadow: 0 0 0 3px rgba(59,130,246,.12); background: #fff; }
+  .actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 6px; }
+  .btn {
+    height: 32px; padding: 0 20px; font: inherit; font-size: 12.5px;
+    border-radius: 7px; border: 1px solid #d9dee5; background: #fff;
+    color: #475569; cursor: pointer;
+  }
+  .btn.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="logo">招</span>
+  <span class="brand">示例招聘</span>
+  <span class="crumb">校园招聘 / 2027 届 / 后端开发工程师</span>
+</div>
+
+<div class="wrap">
+  <h1 class="page-title">网申信息填写</h1>
+  <p class="page-sub">带 <span style="color:#dc2626">*</span> 的为必填项，请确保信息真实有效</p>
+
+  <fieldset>
+    <legend>个人信息</legend>
+    <div class="row">
+      <div class="f"><label class="req">姓名</label><input id="d-name" placeholder="请输入真实姓名" /></div>
+      <div class="f"><label class="req">手机号码</label><input id="d-phone" placeholder="请输入手机号码" /></div>
+    </div>
+    <div class="row">
+      <div class="f"><label class="req">邮箱</label><input id="d-email" placeholder="请输入常用邮箱" /></div>
+      <div class="f"><label>政治面貌</label>
+        <select id="d-political">
+          <option value="">请选择</option>
+          <option>中共党员</option><option>共青团员</option><option>群众</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <div class="f"><label>现居住地址</label><input id="d-address" placeholder="省 / 市 / 区 / 详细地址" /></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>教育背景</legend>
+    <div class="row">
+      <div class="f"><label class="req">毕业院校</label><input id="d-school" placeholder="请输入学校全称" /></div>
+      <div class="f"><label class="req">专业</label><input id="d-major" placeholder="请输入专业名称" /></div>
+    </div>
+    <div class="row">
+      <div class="f"><label>学历</label>
+        <select id="d-degree">
+          <option value="">请选择</option>
+          <option>本科</option><option>硕士研究生</option><option>博士研究生</option>
+        </select>
+      </div>
+      <div class="f"><label>入学时间</label><input id="d-start" type="date" /></div>
+      <div class="f"><label>毕业时间</label><input id="d-end" type="date" /></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>实习经历</legend>
+    <div class="row">
+      <div class="f"><label>实习公司</label><input id="d-company" placeholder="请输入公司名称" /></div>
+      <div class="f"><label>实习职位</label><input id="d-position" placeholder="请输入职位名称" /></div>
+    </div>
+    <div class="row">
+      <div class="f"><label>实习描述</label><textarea id="d-desc" placeholder="请详细描述你的职责范围、工作任务以及取得的成绩"></textarea></div>
+    </div>
+  </fieldset>
+
+  <div class="actions">
+    <button class="btn" type="button">保存草稿</button>
+    <button class="btn primary" type="button">提交申请</button>
+  </div>
+</div>
+
+<script>
+  // 让第一个输入框处于聚焦态，截图更自然
+  window.addEventListener('load', function () {
+    var el = document.getElementById('d-name');
+    if (el) { el.classList.add('focus'); }
+  });
+</script>
+</body>
+</html>

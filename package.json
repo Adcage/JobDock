@@ -1,6 +1,6 @@
 {
   "name": "jobdock",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "private": true,
   "type": "module",
   "description": "求职坞 · 简历填写与求职辅助浏览器扩展（不联网、数据只存本地）",
