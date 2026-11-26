@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>求职坞 · 设置</title>
+  <link rel="stylesheet" href="../shared/styles/tokens.css" />
+  <link rel="stylesheet" href="../shared/styles/components.css" />
+  <link rel="stylesheet" href="./settings.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="head"></div>
+
+    <main class="st-main">
+      <p class="st-sub">
+        数据只存在本机的 <code>chrome.storage.local</code> 里，不上传任何服务器，也不会进 Git。
+      </p>
+
+      <section class="ui-card">
+        <div class="ui-card__head"><span class="ui-card__title">数据概况</span></div>
+        <div class="ui-card__body">
+          <div id="overview" class="st-hint">读取中…</div>
+        </div>
+      </section>
+
+      <section class="ui-card">
+        <div class="ui-card__head"><span class="ui-card__title">简历数据（JSON）</span></div>
+        <div class="ui-card__body">
+          <div class="st-bar">
+            <button class="ui-btn ui-btn--primary" id="save">保存到本地</button>
+            <button class="ui-btn" id="reload">重新载入</button>
+            <button class="ui-btn" id="export">导出 JSON</button>
+            <button class="ui-btn" id="import">导入 JSON</button>
+            <button class="ui-btn ui-btn--danger" id="reset">清空为模板</button>
+            <span class="st-msg" id="msg"></span>
+          </div>
+          <input type="file" id="fileInput" accept=".json,application/json" hidden />
+          <textarea class="st-editor" id="editor" spellcheck="false"></textarea>
+          <div class="st-hint st-hint--mt">
+            改完点「保存到本地」即时生效（侧边栏每次打开都会重新读取）。
+            多条经历是数组，可以继续往里加对象。<br />
+            换电脑 / 搬家 / 备份：用「导出 JSON」存到项目之外，新环境再「导入 JSON」。
+          </div>
+        </div>
+      </section>
+
+      <section class="ui-card">
+        <div class="ui-card__head"><span class="ui-card__title">隐藏悬浮球的网站</span></div>
+        <div class="ui-card__body">
+          <div class="st-hint">
+            在网页上右键悬浮球 → 「在本站隐藏悬浮球」，就会把该域名加到这里；在这里随时恢复。
+          </div>
+          <div class="st-bar st-bar--mt">
+            <button class="ui-btn" id="restoreAll">全部恢复</button>
+            <span class="st-msg" id="hostMsg"></span>
+          </div>
+          <div id="hostList" class="st-hint">读取中…</div>
+        </div>
+      </section>
+
+      <section class="ui-card">
+        <div class="ui-card__head"><span class="ui-card__title">字段对照表</span></div>
+        <div class="ui-card__body">
+          <div class="st-hint">
+            左边是 JSON 里的键名，右边是侧边栏显示的名字。
+          </div>
+          <div id="schemaTable" class="st-hint st-hint--mt">读取中…</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>简历闪填 · 安装后自检</title>
+<style>
+  body { font: 14px/1.7 "Microsoft YaHei", system-ui, sans-serif; margin: 0; padding: 22px 32px; background: #f6f8fb; }
+  h1 { font-size: 18px; margin: 0 0 6px; }
+  .steps { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 10px 16px; margin: 12px 0 18px; }
+  .steps b { color: #b45309; }
+  .status { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 16px; margin-bottom: 16px; }
+  .status div { display: flex; gap: 10px; padding: 3px 0; }
+  .status .k { flex: 0 0 170px; color: #64748b; }
+  .status .v { font-weight: 600; }
+  .ok { color: #15803d; }
+  .no { color: #b91c1c; }
+  fieldset { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; margin: 0 0 14px; padding: 10px 16px; }
+  legend { font-weight: 600; color: #334155; }
+  .row { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+  .row > label { flex: 0 0 110px; color: #475569; }
+  input, select, textarea { font: inherit; padding: 4px 8px; border: 1px solid #cbd5e1; border-radius: 5px; width: 300px; }
+  textarea { height: 54px; }
+</style>
+</head>
+<body>
+<h1>简历闪填 · 安装后自检</h1>
+<div class="steps">
+  <b>请按顺序做 3 步：</b><br />
+  ① 点浏览器工具栏里的「简历闪填」图标 → 右侧弹出侧边栏<br />
+  ② 在侧边栏里点「<b>姓名</b>」这一行（会变蓝）<br />
+  ③ 把鼠标移到下面这个「姓名」输入框并<b>点一下</b><br />
+  完成后本页会自动回报结果，不需要你操作。
+</div>
+
+<div class="status">
+  <div><span class="k">扩展是否注入本页</span><span class="v" id="s-inject">检测中…</span></div>
+  <div><span class="k">侧边栏是否已打开</span><span class="v" id="s-open">—</span></div>
+  <div><span class="k">侧边栏字段条数</span><span class="v" id="s-items">—</span></div>
+  <div><span class="k">姓名是否已填入</span><span class="v" id="s-filled">—</span></div>
+  <div><span class="k">上报状态</span><span class="v" id="s-report">—</span></div>
+</div>
+
+<fieldset>
+  <legend>请把鼠标点到这里</legend>
+  <div class="row"><label>姓名</label><input id="t-name" type="text" /></div>
+  <div class="row"><label>手机号码</label><input id="t-phone" type="text" /></div>
+  <div class="row"><label>学校</label><input id="t-school" type="text" /></div>
+</fieldset>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  let last = '';
+
+  function probe() {
+    const host = document.getElementById('__af_host__');
+    const sr = host && host.shadowRoot;
+    const root = sr && sr.querySelector('.af-root');
+    const out = {
+      ts: Date.now(),
+      injected: !!host,
+      open: !!(root && root.classList.contains('is-open')),
+      items: sr ? sr.querySelectorAll('.af-item').length : 0,
+      name: $('t-name').value,
+      phone: $('t-phone').value,
+      school: $('t-school').value,
+      url: location.href,
+    };
+    return out;
+  }
+
+  function paint(s) {
+    $('s-inject').textContent = s.injected ? '✅ 已注入' : '❌ 未检测到';
+    $('s-inject').className = 'v ' + (s.injected ? 'ok' : 'no');
+    if (s.injected) {
+      $('s-open').textContent = s.open ? '✅ 已打开' : '（还没打开，点一下工具栏图标）';
+      $('s-open').className = 'v ' + (s.open ? 'ok' : 'no');
+      $('s-items').textContent = s.items + ' 项';
+      $('s-items').className = 'v';
+      $('s-filled').textContent = s.name ? '✅ 已填入：' + s.name : '⏳ 还没填';
+      $('s-filled').className = 'v ' + (s.name ? 'ok' : 'no');
+    }
+  }
+
+  async function report(s) {
+    try {
+      const r = await fetch('/report', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(s),
+      });
+      $('s-report').textContent = r.ok ? '✅ 已回报' : '回报失败 ' + r.status;
+      $('s-report').className = 'v ' + (r.ok ? 'ok' : 'no');
+    } catch (e) {
+      $('s-report').textContent = '回报失败（服务未运行）';
+      $('s-report').className = 'v no';
+    }
+  }
+
+  function tick() {
+    const s = probe();
+    paint(s);
+    const key = JSON.stringify([s.injected, s.open, s.items, s.name, s.phone, s.school]);
+    if (key !== last) {
+      last = key;
+      report(s);
+    }
+  }
+
+  tick();
+  setInterval(tick, 700);
+})();
+</script>
+</body>
+</html>

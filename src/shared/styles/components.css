@@ -1,0 +1,446 @@
+/* 通用组件样式：按钮 / 卡片 / 输入控件 / tab / 进度 / 提示 */
+
+/* ------------------------------------------------------------ 基础 */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font: var(--font);
+  color: var(--c-text);
+  background: var(--c-bg);
+}
+
+/* ------------------------------------------------------------ 页头 + tab */
+.ui-head {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  height: var(--head-h);
+  padding: 0 var(--sp-5);
+  background: var(--c-surface);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.ui-head__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--c-text);
+  white-space: nowrap;
+}
+
+.ui-head__logo {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #3b82f6, #2563eb);
+  color: #fff;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.ui-head__ver {
+  font-size: 10px;
+  color: var(--c-text-3);
+  background: var(--c-line-2);
+  border-radius: var(--r-sm);
+  padding: 1px 5px;
+  font-weight: 500;
+}
+
+.ui-tabs {
+  display: flex;
+  gap: var(--sp-1);
+  margin-left: var(--sp-3);
+}
+
+.ui-tab {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 var(--sp-3);
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--c-text-2);
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  cursor: pointer;
+}
+
+.ui-tab:hover {
+  background: var(--c-line-2);
+  color: var(--c-text);
+}
+
+.ui-tab.is-active {
+  background: var(--c-primary-weak);
+  border-color: var(--c-primary-border);
+  color: var(--c-primary);
+  font-weight: 600;
+}
+
+.ui-head__right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+/* ------------------------------------------------------------ 按钮 */
+.ui-btn {
+  height: 30px;
+  padding: 0 var(--sp-3);
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--c-text-2);
+  background: var(--c-surface);
+  border: 1px solid #d9dee5;
+  border-radius: var(--r-md);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ui-btn:hover:not(:disabled) {
+  background: #f1f5f9;
+  color: var(--c-text);
+}
+
+.ui-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ui-btn--primary {
+  background: var(--c-primary);
+  border-color: var(--c-primary);
+  color: #fff;
+}
+
+.ui-btn--primary:hover:not(:disabled) {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.ui-btn--danger {
+  color: #b91c1c;
+  border-color: #f3c6c6;
+}
+
+.ui-btn--danger:hover:not(:disabled) {
+  background: #fef2f2;
+}
+
+.ui-btn--ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+.ui-btn--sm {
+  height: 24px;
+  padding: 0 var(--sp-2);
+  font-size: 11.5px;
+}
+
+/* ------------------------------------------------------------ 卡片 */
+.ui-card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-lg);
+  margin-bottom: var(--sp-4);
+  overflow: hidden;
+}
+
+.ui-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  background: linear-gradient(180deg, #fbfdff, #f6f9fd);
+  border-bottom: 1px solid var(--c-line-2);
+}
+
+.ui-card__title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--c-text);
+}
+
+.ui-card__meta {
+  font-size: 11px;
+  color: var(--c-text-4);
+}
+
+.ui-card__actions {
+  margin-left: auto;
+  display: flex;
+  gap: var(--sp-1);
+}
+
+.ui-card__body {
+  padding: var(--sp-4);
+}
+
+.ui-card.is-collapsed .ui-card__body {
+  display: none;
+}
+
+/* ------------------------------------------------------------ 表单字段 */
+.ui-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ui-field__label {
+  font-size: 11.5px;
+  color: var(--c-text-3);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+}
+
+.ui-field__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--c-ok);
+  flex: 0 0 auto;
+}
+
+.ui-field__hint {
+  font-size: 10.5px;
+  color: var(--c-text-4);
+}
+
+.ui-input,
+.ui-select,
+.ui-textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--c-text);
+  background: #fbfdff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--r-sm);
+  outline: none;
+  padding: 5px 8px;
+}
+
+.ui-input,
+.ui-select {
+  height: 30px;
+}
+
+.ui-textarea {
+  min-height: 64px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.ui-input:focus,
+.ui-select:focus,
+.ui-textarea:focus {
+  background: #fff;
+  border-color: var(--c-primary-border);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.ui-field--wide {
+  grid-column: 1 / -1;
+}
+
+/* 字段网格：默认两列 */
+.ui-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3) var(--sp-4);
+}
+
+@media (max-width: 900px) {
+  .ui-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------------------ 进度条 */
+.ui-progress {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: 12px;
+  color: var(--c-text-3);
+}
+
+.ui-progress__bar {
+  flex: 0 1 220px;
+  height: 6px;
+  background: var(--c-line-2);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+}
+
+.ui-progress__fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #22c55e);
+  border-radius: var(--r-pill);
+  transition: width 0.3s ease;
+}
+
+/* ------------------------------------------------------------ 空状态 */
+.ui-empty {
+  padding: var(--sp-6);
+  text-align: center;
+  color: var(--c-text-4);
+  font-size: 12.5px;
+}
+
+/* ------------------------------------------------------------ 提示条 */
+.ui-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translate(-50%, 10px);
+  max-width: 420px;
+  padding: var(--sp-2) var(--sp-4);
+  font-size: 12.5px;
+  color: #fff;
+  background: rgba(17, 24, 39, 0.92);
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-2);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  z-index: 9999;
+}
+
+.ui-toast.is-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.ui-toast.is-err {
+  background: rgba(185, 28, 28, 0.95);
+}
+
+.ui-toast.is-ok {
+  background: rgba(21, 128, 61, 0.95);
+}
+
+/* ------------------------------------------------------------ 小徽标 */
+.ui-badge {
+  font-size: 10.5px;
+  font-weight: 500;
+  padding: 1px 6px;
+  border-radius: var(--r-pill);
+  background: var(--c-line-2);
+  color: var(--c-text-3);
+}
+
+.ui-badge--ok {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.ui-badge--warn {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* ------------------------------------------------------------ 模态框 */
+.ui-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9998;
+}
+
+.ui-modal {
+  width: 460px;
+  max-width: calc(100vw - 32px);
+  background: var(--c-surface);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-2);
+  overflow: hidden;
+}
+
+.ui-modal__head {
+  padding: var(--sp-3) var(--sp-4);
+  border-bottom: 1px solid var(--c-line-2);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ui-modal__body {
+  padding: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.ui-modal__foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  background: #fbfdff;
+  border-top: 1px solid var(--c-line-2);
+}
+
+.ui-modal__err {
+  font-size: 12px;
+  color: var(--c-danger);
+  min-height: 16px;
+}
+
+/* ------------------------------------------------------------ 自定义字段标记 / 删除 */
+.ui-field__tag {
+  font-size: 9.5px;
+  font-weight: 500;
+  color: var(--c-primary);
+  background: var(--c-primary-weak);
+  border: 1px solid var(--c-primary-border);
+  border-radius: 3px;
+  padding: 0 3px;
+  line-height: 1.5;
+}
+
+.ui-field__del {
+  margin-left: auto;
+  width: 17px;
+  height: 17px;
+  padding: 0;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+  color: var(--c-text-4);
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ui-field__del:hover {
+  background: #fee2e2;
+  color: var(--c-danger);
+}

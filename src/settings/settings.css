@@ -1,0 +1,124 @@
+/* 设置页专属样式（通用组件已在 shared/styles/components.css） */
+.st-main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: var(--sp-4) var(--sp-5) 80px;
+}
+
+.st-sub {
+  margin: 0 0 var(--sp-4);
+  font-size: 12.5px;
+  color: var(--c-text-3);
+}
+
+.st-sub code,
+.st-hint code {
+  background: var(--c-line-2);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+}
+
+.st-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--sp-3);
+}
+
+.st-bar--mt {
+  margin-top: var(--sp-2);
+}
+
+.st-msg {
+  font-size: 12.5px;
+  min-height: 20px;
+}
+
+.st-msg.ok {
+  color: #15803d;
+}
+
+.st-msg.err {
+  color: #b91c1c;
+}
+
+.st-editor {
+  width: 100%;
+  box-sizing: border-box;
+  height: 420px;
+  padding: var(--sp-3);
+  font: var(--font-mono);
+  color: var(--c-text);
+  background: #fbfdff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--r-md);
+  outline: none;
+  resize: vertical;
+  white-space: pre;
+  overflow: auto;
+}
+
+.st-editor:focus {
+  background: #fff;
+  border-color: var(--c-primary-border);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.st-hint {
+  font-size: 12px;
+  color: var(--c-text-3);
+  line-height: 1.7;
+}
+
+.st-hint--mt {
+  margin-top: var(--sp-2);
+}
+
+/* 字段对照表 */
+.st-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.st-table th,
+.st-table td {
+  text-align: left;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--c-line-2);
+}
+
+.st-table th {
+  color: var(--c-text-3);
+  font-weight: 600;
+}
+
+.st-table td.num {
+  color: var(--c-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 隐藏站点列表 */
+.host-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.host-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 6px 10px;
+  background: #fbfdff;
+  border: 1px solid #e8eef6;
+  border-radius: var(--r-md);
+}
+
+.host-name {
+  flex: 1 1 auto;
+  font: var(--font-mono);
+  color: var(--c-text);
+}

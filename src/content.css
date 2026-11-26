@@ -1,0 +1,659 @@
+/* 简历闪填 · 侧边栏样式（注入到 Shadow DOM 内，不会影响页面） */
+
+/* ============================================================ 悬浮球 */
+.af-ball {
+  position: fixed;
+  right: 18px;
+  bottom: 120px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #3b82f6, #2563eb);
+  color: #fff;
+  font: 600 15px/1 -apple-system, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  letter-spacing: 0;
+  cursor: grab;
+  pointer-events: auto;
+  user-select: none;
+  touch-action: none;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.42), 0 0 0 2px rgba(255, 255, 255, 0.85) inset;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  z-index: 2147483647;
+}
+
+.af-ball:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.55), 0 0 0 2px rgba(255, 255, 255, 0.95) inset;
+}
+
+.af-ball.is-dragging {
+  cursor: grabbing;
+  transform: scale(0.96);
+}
+
+.af-ball.is-hidden {
+  display: none;
+}
+
+.af-ball-text {
+  pointer-events: none;
+  transform: translateY(-0.5px);
+}
+
+/* ============================================================ 侧边栏 */
+.af-root {
+  position: fixed;
+  box-sizing: border-box;
+  top: 80px;
+  right: 18px;
+  width: 380px;
+  max-height: calc(100vh - 96px);
+  display: none;
+  flex-direction: column;
+  background: #fff;
+  color: #1f2937;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 14px 44px rgba(15, 23, 42, 0.2);
+  font: 13px/1.5 -apple-system, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  overflow: hidden;
+  pointer-events: auto;
+  z-index: 2147483647;
+}
+
+.af-root.is-open {
+  display: flex;
+}
+
+.af-root.is-resizing {
+  user-select: none;
+}
+
+/* 拖拽调宽高的三个热区 */
+.af-resize-r {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 6px;
+  height: 100%;
+  cursor: ew-resize;
+  z-index: 3;
+}
+
+.af-resize-b {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 6px;
+  cursor: ns-resize;
+  z-index: 3;
+}
+
+.af-resize-br {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 15px;
+  height: 15px;
+  cursor: nwse-resize;
+  z-index: 4;
+}
+
+.af-resize-br::after {
+  content: '';
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid #c9d3e0;
+  border-bottom: 2px solid #c9d3e0;
+  border-radius: 0 0 2px 0;
+}
+
+.af-root:hover .af-resize-br::after {
+  border-color: #7aa7e8;
+}
+
+/* 左边框 + 左下角 */
+.af-resize-l {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  cursor: ew-resize;
+  z-index: 3;
+}
+
+.af-resize-bl {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 15px;
+  height: 15px;
+  cursor: nesw-resize;
+  z-index: 4;
+}
+
+.af-resize-bl::after {
+  content: '';
+  position: absolute;
+  left: 3px;
+  bottom: 3px;
+  width: 7px;
+  height: 7px;
+  border-left: 2px solid #c9d3e0;
+  border-bottom: 2px solid #c9d3e0;
+  border-radius: 0 0 0 2px;
+}
+
+.af-root:hover .af-resize-bl::after {
+  border-color: #7aa7e8;
+}
+
+/* ------------------------------------------------------------ 标题栏 */
+.af-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px;
+  background: linear-gradient(180deg, #f8fafc, #f1f5f9);
+  border-bottom: 1px solid #e5e7eb;
+  cursor: move;
+  user-select: none;
+  flex: 0 0 auto;
+}
+
+.af-title {
+  font-weight: 600;
+  font-size: 13px;
+  color: #111827;
+}
+
+.af-count {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.af-tools {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.af-btn {
+  height: 22px;
+  min-width: 22px;
+  padding: 0 7px;
+  font-size: 11px;
+  color: #475569;
+  background: #fff;
+  border: 1px solid #d9dee5;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.af-btn:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.af-btn.is-on {
+  background: #eef6ff;
+  border-color: #9ecbff;
+  color: #1d6fd8;
+}
+
+.af-close {
+  font-size: 15px;
+  color: #94a3b8;
+}
+
+.af-close:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+/* ------------------------------------------------------------ 状态条 */
+.af-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  font-size: 11.5px;
+  color: #64748b;
+  background: #fbfdff;
+  border-bottom: 1px solid #eef2f6;
+  flex: 0 0 auto;
+}
+
+.af-status-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 只在取点模式显示的小撤销按钮（Esc 依然有效） */
+.af-status-cancel {
+  display: none;
+  flex: 0 0 auto;
+  width: 19px;
+  height: 19px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  color: #1d6fd8;
+  background: #fff;
+  border: 1px solid #cfe0f5;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.af-status.is-armed .af-status-cancel {
+  display: inline-flex;
+}
+
+.af-status-cancel:hover {
+  background: #eef6ff;
+  border-color: #9ecbff;
+}
+
+.af-status.is-armed {
+  color: #1d6fd8;
+  background: #eff7ff;
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------ 搜索 */
+.af-search-wrap {
+  padding: 8px 10px 6px;
+  flex: 0 0 auto;
+}
+
+.af-search {
+  width: 100%;
+  box-sizing: border-box;
+  height: 28px;
+  padding: 0 9px;
+  font-size: 12px;
+  color: #0f172a;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  outline: none;
+}
+
+.af-search:focus {
+  background: #fff;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* ------------------------------------------------------------ 两栏布局 */
+.af-body {
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* 左侧模块导航 */
+.af-nav {
+  flex: 0 0 88px;
+  width: 88px;
+  overflow-y: auto;
+  padding: 4px 0;
+  background: #fbfdff;
+  border-right: 1px solid #eef2f6;
+  overscroll-behavior: contain;
+}
+
+.af-nav::-webkit-scrollbar {
+  width: 6px;
+}
+
+.af-nav::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 3px;
+}
+
+.af-nav-item {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 8px 7px 10px;
+  text-align: left;
+  font: inherit;
+  font-size: 11.5px;
+  color: #64748b;
+  background: transparent;
+  border: none;
+  border-left: 2px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.af-nav-item:hover {
+  background: #f1f7ff;
+  color: #1d6fd8;
+}
+
+.af-nav-item.is-active {
+  background: #eef6ff;
+  border-left-color: #3b82f6;
+  color: #1d6fd8;
+  font-weight: 600;
+}
+
+/* 右侧字段列表 */
+.af-list {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-y: auto;
+  padding: 4px 8px 8px;
+  overscroll-behavior: contain;
+}
+
+.af-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.af-list::-webkit-scrollbar-thumb {
+  background: #d3dae3;
+  border-radius: 4px;
+}
+
+/* ------------------------------------------------------------ 分组 & 字段 */
+.af-group {
+  margin-bottom: 10px;
+}
+
+.af-gtitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 4px 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #334155;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 1;
+}
+
+.af-gcnt {
+  font-weight: 400;
+  font-size: 10.5px;
+  color: #94a3b8;
+}
+
+/* 多条记录时的每条小标题（取代原来的下拉切换） */
+.af-rec-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 6px 0 4px 2px;
+  padding-left: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+  border-left: 2px solid #cbd5e1;
+  line-height: 1.5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.af-group > .af-rec-title:first-of-type {
+  margin-top: 2px;
+}
+
+/* 一行只有一个名字，内容收起来，悬浮才看 —— 标签式横向换行排版 */
+.af-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0 2px 2px;
+}
+
+.af-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  padding: 3px 9px;
+  background: #f3f7fc;
+  border: 1px solid #e4ebf4;
+  border-radius: 11px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #334155;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.af-item:hover {
+  background: #e9f3ff;
+  border-color: #c9e0ff;
+  color: #1d6fd8;
+}
+
+.af-item.is-armed {
+  background: #dceaff;
+  border-color: #3b82f6;
+  color: #1d6fd8;
+  font-weight: 600;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.18);
+}
+
+.af-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 空字段：淡化背景 + 浅字，但依然占位可见 */
+.af-item.is-empty {
+  background: #fafbfd;
+  border-color: #eef1f6;
+}
+
+.af-item.is-empty .af-label {
+  color: #b6c0cd;
+}
+
+/* 有值的小圆点 */
+.af-mark {
+  flex: 0 0 auto;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.af-mark.has-value {
+  background: #22c55e;
+}
+
+.af-item.is-armed .af-mark.has-value {
+  background: #2563eb;
+}
+
+/* 内容默认不显示，只在悬浮浮层里出现（保留在 DOM 里，便于检索和测试） */
+.af-val {
+  display: none;
+}
+
+.af-nothing {
+  padding: 24px 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.af-foot {
+  padding: 6px 10px;
+  font-size: 10.5px;
+  color: #9aa6b5;
+  background: #fbfdff;
+  border-top: 1px solid #eef2f6;
+  flex: 0 0 auto;
+  text-align: center;
+}
+
+/* ============================================================ 悬浮内容浮层 */
+.af-tip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  max-width: 300px;
+  max-height: 260px;
+  overflow: auto;
+  padding: 8px 10px;
+  font: 12px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  color: #0f172a;
+  background: #fff;
+  border: 1px solid #dbe3ec;
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+  white-space: pre-wrap;
+  word-break: break-word;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+  z-index: 2147483647;
+}
+
+.af-tip.is-show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.af-tip.is-empty {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* ============================================================ 提示条 */
+.af-toast {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 10px);
+  max-width: 330px;
+  padding: 7px 12px;
+  font: 12px/1.5 -apple-system, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  color: #fff;
+  background: rgba(17, 24, 39, 0.92);
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  text-align: center;
+  z-index: 2147483647;
+}
+
+.af-toast.is-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ============================================================ 悬浮球右键菜单 */
+.af-ball-menu {
+  position: fixed;
+  min-width: 168px;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.2);
+  font: 12px/1.5 -apple-system, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  z-index: 2147483647;
+  pointer-events: auto;
+}
+
+.af-ball-menu-title {
+  padding: 2px 8px 5px;
+  font-size: 10.5px;
+  color: #94a3b8;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.af-ball-menu-item {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  text-align: left;
+  font: inherit;
+  font-size: 12px;
+  color: #334155;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.af-ball-menu-item:hover {
+  background: #eef6ff;
+  color: #1d6fd8;
+}
+
+.af-ball-menu-tip {
+  padding: 5px 8px 2px;
+  font-size: 10.5px;
+  color: #b6c0cd;
+}
+
+/* ============================================================ 页面高亮 */
+.af-hover-target {
+  outline: 2px dashed #3b82f6 !important;
+  outline-offset: 2px !important;
+  background-color: rgba(59, 130, 246, 0.08) !important;
+  cursor: crosshair !important;
+}
+
+.af-done-target {
+  outline: 2px solid #22c55e !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25) !important;
+  transition: box-shadow 0.2s ease;
+}
+
+/* 标题栏版本标签：用来确认浏览器是否已经加载到最新代码 */
+.af-ver {
+  font-size: 10px;
+  font-weight: 500;
+  color: #64748b;
+  background: #eef2f7;
+  border-radius: 4px;
+  padding: 1px 5px;
+  line-height: 1.4;
+  user-select: text;
+}

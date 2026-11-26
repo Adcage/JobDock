@@ -1,0 +1,181 @@
+/* 简历编辑页布局：页头 + 进度条 + 左侧导航 + 右侧表单 + 底部操作 */
+.ed-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.ed-loading {
+  padding: var(--sp-6);
+  color: var(--c-text-4);
+  text-align: center;
+}
+
+/* ------------------------------------------------------------ 进度条 */
+.ed-progress {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-5);
+  background: var(--c-surface);
+  border-bottom: 1px solid var(--c-line-2);
+  flex: 0 0 auto;
+}
+
+.ed-progress__text {
+  font-size: 12px;
+  color: var(--c-text-3);
+  white-space: nowrap;
+}
+
+.ed-progress__pct {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--c-primary);
+  min-width: 36px;
+}
+
+/* ------------------------------------------------------------ 主体两栏 */
+.ed-body {
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 0;
+  align-items: stretch;
+}
+
+/* 左侧导航 */
+.ed-nav {
+  flex: 0 0 var(--nav-w);
+  width: var(--nav-w);
+  padding: var(--sp-2) 0;
+  background: var(--c-surface);
+  border-right: 1px solid var(--c-line);
+  overflow-y: auto;
+  position: sticky;
+  top: var(--head-h);
+  align-self: flex-start;
+  max-height: calc(100vh - var(--head-h));
+}
+
+.ed-nav__item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  padding: 7px var(--sp-3) 7px var(--sp-4);
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--c-text-3);
+  background: transparent;
+  border: none;
+  border-left: 2px solid transparent;
+  cursor: pointer;
+  text-align: left;
+}
+
+.ed-nav__item:hover {
+  background: #f4f9ff;
+  color: var(--c-primary);
+}
+
+.ed-nav__item.is-active {
+  background: var(--c-primary-weak);
+  border-left-color: var(--c-primary);
+  color: var(--c-primary);
+  font-weight: 600;
+}
+
+.ed-nav__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ed-nav__stat {
+  font-size: 10.5px;
+  color: var(--c-text-4);
+  font-variant-numeric: tabular-nums;
+}
+
+.ed-nav__stat.is-done {
+  color: var(--c-ok);
+  font-weight: 600;
+}
+
+/* 右侧表单区 */
+.ed-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: var(--sp-4) var(--sp-5) 120px;
+  overflow-y: auto;
+  max-height: calc(100vh - var(--head-h));
+}
+
+.ed-section {
+  scroll-margin-top: var(--sp-4);
+  margin-bottom: var(--sp-4);
+}
+
+.ed-section__head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0 var(--sp-3);
+  border-bottom: 1px solid var(--c-line-2);
+  margin-bottom: var(--sp-3);
+  position: sticky;
+  top: calc(var(--sp-4) * -1);
+  background: var(--c-bg);
+  z-index: 2;
+}
+
+.ed-section__title {
+  font-size: 13.5px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--c-text);
+}
+
+.ed-section__actions {
+  margin-left: auto;
+  display: flex;
+  gap: var(--sp-2);
+}
+
+/* 单条模块（个人信息等）用一张卡片，不显示折叠头 */
+.ed-single .ui-card {
+  margin-bottom: 0;
+}
+
+/* 底部操作条 */
+.ed-foot {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  height: 52px;
+  padding: 0 var(--sp-5);
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 1px solid var(--c-line);
+  backdrop-filter: blur(6px);
+  z-index: 20;
+}
+
+.ed-saved {
+  font-size: 11.5px;
+  color: var(--c-text-4);
+}
+
+.ed-foot__spacer {
+  flex: 1 1 auto;
+}
+
+.ed-foot__pos {
+  font-size: 11.5px;
+  color: var(--c-text-3);
+}

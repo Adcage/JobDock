@@ -1,0 +1,305 @@
+{
+  "resumeName": "我的简历",
+  "personal": {
+    "name": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "gender": "",
+    "birth_date": "",
+    "age": "",
+    "highest_degree": "",
+    "graduate_school": "",
+    "graduation_time": "",
+    "work_status": "",
+    "is_poor_student": "",
+    "name_pinyin": "",
+    "english_name": "",
+    "nationality": "",
+    "ethnicity": "",
+    "political_status": "",
+    "marital_status": "",
+    "id_type": "",
+    "id_card": "",
+    "native_place": "",
+    "origin_place": "",
+    "household_type": "",
+    "household_address": "",
+    "academic_degree": "",
+    "graduation_major": "",
+    "learning_mode": "",
+    "graduate_status": "",
+    "career_years": "",
+    "last_company": "",
+    "wechat_id": "",
+    "qq_id": "",
+    "personal_workspace_url": "",
+    "english_level": "",
+    "gaokao_exam_date": "",
+    "gaokao_score": "",
+    "gaokao_subject": "",
+    "professional_rank": "",
+    "emergency_contact_name": "",
+    "emergency_contact_relation": "",
+    "emergency_phone": "",
+    "postal_code": "",
+    "health_status": "",
+    "has_long_term_disease": "",
+    "has_criminal_record": "",
+    "has_military_service": "",
+    "is_veteran": "",
+    "blood_type": "",
+    "party_join_date": "",
+    "is_recommended_for_graduate_study": "",
+    "has_overseas_study_experience": "",
+    "is_color_weakness": "",
+    "political_membership_date": "",
+    "archive_location": "",
+    "height": "",
+    "weight": "",
+    "self_introduction": "",
+    "personal_advantages": "",
+    "hobbies": "",
+    "career_plan": "",
+    "has_overseas_identity": ""
+  },
+  "job_intention": {
+    "target_position": "",
+    "target_industry": "",
+    "current_industry": "",
+    "preferred_city": "",
+    "expected_salary": "",
+    "expected_salary_year": "",
+    "current_salary": "",
+    "availability_date": "",
+    "interview_city": "",
+    "has_relative_in_target_company": "",
+    "recruitment_source": "",
+    "accepts_adjustment": ""
+  },
+  "education": [
+    {
+      "school": "",
+      "degree": "",
+      "education_status": "",
+      "major": "",
+      "major_category": "",
+      "academic_degree": "",
+      "academic_degree_type": "",
+      "school_city": "",
+      "start_date": "",
+      "end_date": "",
+      "date_range": "",
+      "education_award_date": "",
+      "is_unified_admission": "",
+      "is_top_up_degree": "",
+      "department": "",
+      "school_type": "",
+      "study_duration": "",
+      "academic_degree_category": "",
+      "education_mode": "",
+      "admission_category": "",
+      "gpa": "",
+      "failed_course_count": "",
+      "class_rank": "",
+      "major_rank": "",
+      "major_person_num": "",
+      "diploma_number": "",
+      "degree_certificate_number": "",
+      "student_id": "",
+      "advisor_name": "",
+      "lab_name": "",
+      "is_national_key_lab": "",
+      "is_joint_training": "",
+      "counselor_name": "",
+      "counselor_contact": "",
+      "is_overseas_school": "",
+      "description": "",
+      "major_description": "",
+      "major_courses": "",
+      "research_focus": "",
+      "graduation_thesis": ""
+    }
+  ],
+  "internships": [
+    {
+      "company": "",
+      "company_size": "",
+      "is_overseas_experience": "",
+      "position": "",
+      "department": "",
+      "start_date": "",
+      "end_date": "",
+      "date_range": "",
+      "description": "",
+      "industry": "",
+      "employment_nature": "",
+      "salary_year": "",
+      "departure_reason": "",
+      "address": "",
+      "reference_name": "",
+      "reference_contact": "",
+      "reference_title": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "",
+      "team_size": "",
+      "is_overseas_experience": "",
+      "role": "",
+      "start_date": "",
+      "end_date": "",
+      "date_range": "",
+      "description": "",
+      "responsibilities": "",
+      "project_result": "",
+      "project_link": "",
+      "practice_method": "",
+      "address": "",
+      "reference_name": "",
+      "reference_contact": "",
+      "reference_title": ""
+    }
+  ],
+  "cadre_experiences": [
+    {
+      "organization": "",
+      "level": "",
+      "position": "",
+      "start_date": "",
+      "end_date": "",
+      "date_range": "",
+      "work_content": "",
+      "personal_responsibility": ""
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "",
+      "company_size": "",
+      "is_overseas_experience": "",
+      "position": "",
+      "department": "",
+      "target_city": "",
+      "start_date": "",
+      "end_date": "",
+      "date_range": "",
+      "description": "",
+      "industry": "",
+      "employment_nature": "",
+      "salary": "",
+      "salary_year": "",
+      "reference_name": "",
+      "reference_contact": "",
+      "reference_title": "",
+      "departure_reason": ""
+    }
+  ],
+  "social_practices": [
+    {
+      "organization": "",
+      "position": "",
+      "start_date": "",
+      "end_date": "",
+      "date_range": "",
+      "description": ""
+    }
+  ],
+  "skills": {
+    "technical": "",
+    "language": "",
+    "software": "",
+    "certificate": "",
+    "soft": ""
+  },
+  "certificate": [
+    {
+      "certificate_name": "",
+      "certificate_type": "",
+      "certificate_date": "",
+      "certificate_id": "",
+      "certicate_department": "",
+      "certicate_score": "",
+      "certicate_validdate": "",
+      "certicate_description": ""
+    }
+  ],
+  "language_skills": [
+    {
+      "language_type": "",
+      "proficiency_level": "",
+      "certificate_name": "",
+      "certificate_score": "",
+      "listening_speaking": "",
+      "reading_writing": "",
+      "acquired_at": ""
+    }
+  ],
+  "family_relations": [
+    {
+      "name": "",
+      "relation": "",
+      "phone": "",
+      "id_card": "",
+      "company": "",
+      "position": "",
+      "address": "",
+      "birth_date": "",
+      "age": "",
+      "gender": "",
+      "education_level": "",
+      "ethnicity": "",
+      "political_status": ""
+    }
+  ],
+  "awards": [
+    {
+      "name": "",
+      "level": "",
+      "award_level": "",
+      "award_type": "",
+      "organization": "",
+      "date": "",
+      "end_date": "",
+      "date_range": "",
+      "description": ""
+    }
+  ],
+  "patents": [
+    {
+      "title": "",
+      "patent_number": "",
+      "status": "",
+      "applicant_date": "",
+      "inventors": "",
+      "description": ""
+    }
+  ],
+  "publications": [
+    {
+      "title": "",
+      "journal": "",
+      "authors": "",
+      "journal_level": "",
+      "author_order": "",
+      "publish_date": "",
+      "doi": "",
+      "paper_url": "",
+      "description": "",
+      "journal_issue": "",
+      "impact_factor": ""
+    }
+  ],
+  "training_experiences": [
+    {
+      "trainingName": "",
+      "startDate": "",
+      "endDate": "",
+      "trainingDate": "",
+      "trainingInstitution": "",
+      "trainingOutcome": "",
+      "trainingContent": ""
+    }
+  ]
+}

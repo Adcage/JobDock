@@ -1,0 +1,22 @@
+{
+  "name": "jobdock",
+  "version": "1.5.1",
+  "private": true,
+  "type": "module",
+  "description": "求职坞 · 简历填写与求职辅助浏览器扩展（不联网、数据只存本地）",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node tests/run-all.mjs",
+    "test:ui": "node tests/run-all.mjs ui",
+    "test:editor": "node tests/run-all.mjs editor",
+    "shot": "node tests/tools/shot.mjs",
+    "serve": "node tests/tools/serve.mjs"
+  },
+  "comments": {
+    "no-dependencies": "扩展本体零依赖、零构建，clone 下来直接加载即可；测试只用 Node 内置模块。",
+    "version": "这里的 version 与 manifest.json 保持一致。"
+  }
+}

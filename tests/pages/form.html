@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>模拟网申表单 · 简历闪填测试页</title>
+<style>
+  body { font: 14px/1.6 "Microsoft YaHei", system-ui, sans-serif; margin: 0; padding: 24px 32px; background: #f6f8fb; }
+  h1 { font-size: 18px; }
+  fieldset { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; margin: 0 0 16px; padding: 12px 16px; }
+  legend { font-weight: 600; color: #334155; }
+  .row { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+  .row > label { flex: 0 0 120px; color: #475569; }
+  input, select, textarea { font: inherit; padding: 4px 8px; border: 1px solid #cbd5e1; border-radius: 5px; width: 320px; }
+  textarea { height: 60px; }
+  .fake-editor { width: 320px; min-height: 40px; padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 5px; background: #fff; }
+  /* 模拟 Element UI 自定义下拉 */
+  .el-select { position: relative; display: inline-block; width: 320px; }
+  .el-select input { width: 100%; box-sizing: border-box; }
+  .el-select-dropdown { position: absolute; z-index: 10; top: 32px; left: 0; width: 320px; background: #fff;
+    border: 1px solid #dcdfe6; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,.12); max-height: 200px; overflow: auto; }
+  .el-select-dropdown__item { padding: 6px 12px; cursor: pointer; list-style: none; }
+  .el-select-dropdown__item:hover { background: #f5f7fa; }
+  .el-select-dropdown__item.is-selected { color: #409eff; font-weight: 600; }
+  ul { margin: 0; padding: 0; }
+</style>
+</head>
+<body>
+<h1>模拟网申表单（测试用）</h1>
+
+<fieldset>
+  <legend>个人信息</legend>
+  <div class="row"><label>姓名</label><input id="t-name" type="text" /></div>
+  <div class="row"><label>手机号码</label><input id="t-phone" type="tel" /></div>
+  <div class="row"><label>邮箱</label><input id="t-email" type="email" /></div>
+  <div class="row"><label>现居住地址</label><input id="t-address" type="text" /></div>
+  <div class="row"><label>自我介绍</label><textarea id="t-intro"></textarea></div>
+  <div class="row"><label>个人优势</label><div id="t-adv" class="fake-editor" contenteditable="true"></div></div>
+  <div class="row"><label>已预填内容</label><input id="t-prefilled" type="text" value="已有内容" /></div>
+</fieldset>
+
+<fieldset>
+  <legend>教育背景</legend>
+  <div class="row"><label>学校</label><input id="t-school" type="text" /></div>
+  <div class="row"><label>学历</label>
+    <select id="t-degree">
+      <option value="">请选择</option>
+      <option value="博士研究生">博士研究生</option>
+      <option value="硕士研究生">硕士研究生</option>
+      <option value="本科">本科</option>
+      <option value="专科">专科</option>
+    </select>
+  </div>
+  <div class="row"><label>入学时间</label><input id="t-start" type="date" /></div>
+  <div class="row"><label>专业（自定义下拉）</label>
+    <div class="el-select" id="t-major">
+      <div class="el-input"><input class="el-input__inner" readonly placeholder="请选择专业" /></div>
+      <div class="el-select-dropdown" style="display:none">
+        <ul>
+          <li class="el-select-dropdown__item">示例专业甲</li>
+          <li class="el-select-dropdown__item">示例专业丙</li>
+          <li class="el-select-dropdown__item">示例专业乙</li>
+          <li class="el-select-dropdown__item">示例专业丁</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</fieldset>
+
+<fieldset>
+  <legend>项目经历</legend>
+  <div class="row"><label>项目名称</label><input id="t-proj" type="text" /></div>
+</fieldset>
+
+<script>
+  // 模拟 Element UI 的下拉交互
+  (function () {
+    const wrap = document.getElementById('t-major');
+    const input = wrap.querySelector('input');
+    const dd = wrap.querySelector('.el-select-dropdown');
+
+    function toggle(show) {
+      const next = typeof show === 'boolean' ? show : dd.style.display === 'none';
+      dd.style.display = next ? 'block' : 'none';
+    }
+
+    wrap.addEventListener('click', function (e) {
+      if (e.target.classList.contains('el-select-dropdown__item')) {
+        wrap.querySelectorAll('.el-select-dropdown__item').forEach((n) => n.classList.remove('is-selected'));
+        e.target.classList.add('is-selected');
+        input.value = e.target.textContent.trim();
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+        input.dispatchEvent(new Event('change', { bubbles: true }));
+        toggle(false);
+        return;
+      }
+      if (dd.style.display === 'none') toggle(true);
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) toggle(false);
+    });
+  })();
+
+  // 供测试脚本读取页面状态
+  window.__readState = function () {
+    return {
+      name: document.getElementById('t-name').value,
+      phone: document.getElementById('t-phone').value,
+      email: document.getElementById('t-email').value,
+      address: document.getElementById('t-address').value,
+      intro: document.getElementById('t-intro').value,
+      adv: document.getElementById('t-adv').textContent,
+      prefilled: document.getElementById('t-prefilled').value,
+      school: document.getElementById('t-school').value,
+      degree: document.getElementById('t-degree').value,
+      start: document.getElementById('t-start').value,
+      major: document.querySelector('#t-major input').value,
+      proj: document.getElementById('t-proj').value,
+    };
+  };
+</script>
+</body>
+</html>

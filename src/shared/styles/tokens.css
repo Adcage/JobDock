@@ -1,0 +1,44 @@
+/* 设计变量：所有页面和组件都从这里取值，改一处全局生效 */
+:root {
+  /* 颜色 */
+  --c-primary: #2563eb;
+  --c-primary-weak: #eef6ff;
+  --c-primary-border: #9ecbff;
+  --c-text: #1f2937;
+  --c-text-2: #475569;
+  --c-text-3: #64748b;
+  --c-text-4: #94a3b8;
+  --c-line: #e5e7eb;
+  --c-line-2: #eef2f6;
+  --c-bg: #f7f9fc;
+  --c-surface: #ffffff;
+  --c-ok: #22c55e;
+  --c-warn: #f59e0b;
+  --c-danger: #dc2626;
+
+  /* 圆角 */
+  --r-sm: 6px;
+  --r-md: 9px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  /* 间距 */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+
+  /* 阴影 */
+  --sh-1: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --sh-2: 0 10px 28px rgba(15, 23, 42, 0.14);
+
+  /* 字体 */
+  --font: 13px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: 12.5px/1.6 Consolas, "Cascadia Mono", Menlo, monospace;
+
+  /* 布局 */
+  --nav-w: 200px;
+  --head-h: 56px;
+}

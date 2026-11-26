@@ -1,0 +1,3097 @@
+{
+ "groups": [
+  {
+   "key": "personal",
+   "name": "个人信息",
+   "type": "single",
+   "fields": [
+    {
+     "key": "name",
+     "name": "姓名",
+     "comment": "真实姓名",
+     "virtual": false
+    },
+    {
+     "key": "phone",
+     "name": "电话",
+     "comment": "手机号码",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "email",
+     "name": "邮箱",
+     "comment": "联系邮箱",
+     "inputType": "email",
+     "virtual": false
+    },
+    {
+     "key": "address",
+     "name": "现居住地址",
+     "comment": "居住所在地/通讯地址，所在国家地址",
+     "virtual": false
+    },
+    {
+     "key": "gender",
+     "name": "性别",
+     "comment": "性别",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "男",
+       "value": "男"
+      },
+      {
+       "label": "女",
+       "value": "女"
+      }
+     ]
+    },
+    {
+     "key": "birth_date",
+     "name": "出生日期",
+     "comment": "出生日期",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "age",
+     "name": "年龄",
+     "comment": "年龄",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "highest_degree",
+     "name": "最高学历",
+     "comment": "最高学历",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "博士研究生",
+       "value": "博士研究生"
+      },
+      {
+       "label": "硕士研究生",
+       "value": "硕士研究生"
+      },
+      {
+       "label": "本科",
+       "value": "本科"
+      },
+      {
+       "label": "专科",
+       "value": "专科"
+      },
+      {
+       "label": "高中",
+       "value": "高中"
+      },
+      {
+       "label": "中专",
+       "value": "中专"
+      },
+      {
+       "label": "初中",
+       "value": "初中"
+      },
+      {
+       "label": "小学",
+       "value": "小学"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "graduate_school",
+     "name": "毕业院校",
+     "comment": "毕业院校",
+     "virtual": false
+    },
+    {
+     "key": "graduation_time",
+     "name": "毕业时间",
+     "comment": "毕业时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "work_status",
+     "name": "工作状态",
+     "comment": "当前求职状态",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "在校",
+       "value": "在校"
+      },
+      {
+       "label": "应届毕业生",
+       "value": "应届毕业生"
+      },
+      {
+       "label": "待业",
+       "value": "待业"
+      },
+      {
+       "label": "在职，考虑机会",
+       "value": "在职，考虑机会"
+      },
+      {
+       "label": "在职，暂不考虑",
+       "value": "在职，暂不考虑"
+      },
+      {
+       "label": "离职",
+       "value": "离职"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "is_poor_student",
+     "name": "是否贫困生",
+     "comment": "是否属于家庭经济困难学生",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "name_pinyin",
+     "name": "姓名拼音",
+     "comment": "姓名拼音，便于英文表单填写",
+     "virtual": false
+    },
+    {
+     "key": "english_name",
+     "name": "英文姓名",
+     "comment": "完整英文姓名",
+     "virtual": false
+    },
+    {
+     "key": "nationality",
+     "name": "国籍",
+     "comment": "国籍",
+     "virtual": false
+    },
+    {
+     "key": "ethnicity",
+     "name": "民族",
+     "comment": "民族信息",
+     "virtual": false
+    },
+    {
+     "key": "political_status",
+     "name": "政治面貌",
+     "comment": "政治面貌",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "中共党员",
+       "value": "中共党员"
+      },
+      {
+       "label": "中共预备党员",
+       "value": "中共预备党员"
+      },
+      {
+       "label": "共青团员",
+       "value": "共青团员"
+      },
+      {
+       "label": "群众",
+       "value": "群众"
+      },
+      {
+       "label": "民主党派",
+       "value": "民主党派"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "marital_status",
+     "name": "婚姻状况",
+     "comment": "婚姻状况",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "未婚",
+       "value": "未婚"
+      },
+      {
+       "label": "已婚",
+       "value": "已婚"
+      },
+      {
+       "label": "离异",
+       "value": "离异"
+      },
+      {
+       "label": "丧偶",
+       "value": "丧偶"
+      }
+     ]
+    },
+    {
+     "key": "id_type",
+     "name": "证件类型",
+     "comment": "证件类型",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "身份证",
+       "value": "身份证"
+      },
+      {
+       "label": "护照",
+       "value": "护照"
+      },
+      {
+       "label": "港澳居民来往内地通行证",
+       "value": "港澳居民来往内地通行证"
+      },
+      {
+       "label": "台湾居民来往大陆通行证",
+       "value": "台湾居民来往大陆通行证"
+      },
+      {
+       "label": "军官证",
+       "value": "军官证"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "id_card",
+     "name": "身份证号",
+     "comment": "身份证号码",
+     "virtual": false
+    },
+    {
+     "key": "native_place",
+     "name": "籍贯",
+     "comment": "籍贯（省市）",
+     "virtual": false
+    },
+    {
+     "key": "origin_place",
+     "name": "生源地",
+     "comment": "毕业生生源地",
+     "virtual": false
+    },
+    {
+     "key": "household_type",
+     "name": "户口性质",
+     "comment": "户口性质，如城镇或农村",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "城镇",
+       "value": "城镇"
+      },
+      {
+       "label": "农村",
+       "value": "农村"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "household_address",
+     "name": "户口所在地",
+     "comment": "户口所在地/出生地",
+     "virtual": false
+    },
+    {
+     "key": "academic_degree",
+     "name": "学位",
+     "comment": "最高学位",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "学士",
+       "value": "学士"
+      },
+      {
+       "label": "硕士",
+       "value": "硕士"
+      },
+      {
+       "label": "博士",
+       "value": "博士"
+      },
+      {
+       "label": "无学位",
+       "value": "无学位"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "master_school",
+     "name": "硕士学校",
+     "comment": "取硕士教育经历的学校，多段硕士取毕业时间较晚的一段；无硕士经历留空",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "undergraduate_school",
+     "name": "本科学校",
+     "comment": "取本科教育经历的学校，多段本科取毕业时间较晚的一段；无本科经历留空",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "master_major",
+     "name": "硕士专业",
+     "comment": "取硕士学校对应的同一段教育经历的专业；无硕士经历留空",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "undergraduate_major",
+     "name": "本科专业",
+     "comment": "取本科学校对应的同一段教育经历的专业；无本科经历留空",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "graduation_major",
+     "name": "毕业专业",
+     "comment": "按最高学历对应教育经历的专业自动计算",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "learning_mode",
+     "name": "学习形式",
+     "comment": "最高学历对应的学习形式",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "全日制",
+       "value": "全日制"
+      },
+      {
+       "label": "非全日制",
+       "value": "非全日制"
+      },
+      {
+       "label": "业余",
+       "value": "业余"
+      },
+      {
+       "label": "函授",
+       "value": "函授"
+      },
+      {
+       "label": "成人教育",
+       "value": "成人教育"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "graduate_status",
+     "name": "是否应届生",
+     "comment": "是否为应届毕业生",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "career_years",
+     "name": "工作年限",
+     "comment": "总工作年限(在读or应届写0)",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "last_company",
+     "name": "上一家公司",
+     "comment": "最近工作单位",
+     "virtual": false
+    },
+    {
+     "key": "wechat_id",
+     "name": "微信号",
+     "comment": "即时通讯微信号",
+     "virtual": false
+    },
+    {
+     "key": "qq_id",
+     "name": "QQ号",
+     "comment": "QQ号码",
+     "virtual": false
+    },
+    {
+     "key": "personal_workspace_url",
+     "name": "个人主页/作品链接",
+     "comment": "个人主页、作品集或代码仓库链接",
+     "virtual": false
+    },
+    {
+     "key": "english_level",
+     "name": "英语等级",
+     "comment": "选择已取得的最高英语等级",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "CET-4",
+       "value": "CET-4"
+      },
+      {
+       "label": "CET-6",
+       "value": "CET-6"
+      },
+      {
+       "label": "TEM-4",
+       "value": "TEM-4"
+      },
+      {
+       "label": "TEM-8",
+       "value": "TEM-8"
+      },
+      {
+       "label": "雅思",
+       "value": "雅思"
+      },
+      {
+       "label": "托福",
+       "value": "托福"
+      },
+      {
+       "label": "托业",
+       "value": "托业"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "english_level_score",
+     "name": "英语等级成绩",
+     "comment": "根据外语能力中的英语记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "gaokao_exam_date",
+     "name": "高考时间",
+     "comment": "高考参加时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "gaokao_score",
+     "name": "高考分数",
+     "comment": "高考成绩",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "gaokao_subject",
+     "name": "高考科目",
+     "comment": "高考选科组合",
+     "virtual": false
+    },
+    {
+     "key": "professional_rank",
+     "name": "专业技术职级",
+     "comment": "专业技术资格等级",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "初级",
+       "value": "初级"
+      },
+      {
+       "label": "中级",
+       "value": "中级"
+      },
+      {
+       "label": "高级",
+       "value": "高级"
+      },
+      {
+       "label": "正高级",
+       "value": "正高级"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "emergency_contact_name",
+     "name": "紧急联系人姓名",
+     "comment": "紧急联系人姓名",
+     "virtual": false
+    },
+    {
+     "key": "emergency_contact_relation",
+     "name": "紧急联系人关系",
+     "comment": "与紧急联系人的关系",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "父亲",
+       "value": "父亲"
+      },
+      {
+       "label": "母亲",
+       "value": "母亲"
+      },
+      {
+       "label": "配偶",
+       "value": "配偶"
+      },
+      {
+       "label": "兄弟",
+       "value": "兄弟"
+      },
+      {
+       "label": "姐妹",
+       "value": "姐妹"
+      },
+      {
+       "label": "子女",
+       "value": "子女"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "emergency_phone",
+     "name": "紧急联系电话",
+     "comment": "紧急联系人电话",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "postal_code",
+     "name": "邮政编码",
+     "comment": "现居住地邮编",
+     "virtual": false
+    },
+    {
+     "key": "health_status",
+     "name": "健康状况",
+     "comment": "整体健康状态",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "健康",
+       "value": "健康"
+      },
+      {
+       "label": "良好",
+       "value": "良好"
+      },
+      {
+       "label": "一般",
+       "value": "一般"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "has_long_term_disease",
+     "name": "是否有长期病史",
+     "comment": "是否存在长期病史",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "has_criminal_record",
+     "name": "是否有犯罪记录",
+     "comment": "是否存在犯罪记录",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "has_military_service",
+     "name": "是否服兵役",
+     "comment": "是否曾服兵役",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "is_veteran",
+     "name": "是否退伍军人",
+     "comment": "是否为退伍军人",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "blood_type",
+     "name": "血型",
+     "comment": "血型信息",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "A型",
+       "value": "A型"
+      },
+      {
+       "label": "B型",
+       "value": "B型"
+      },
+      {
+       "label": "AB型",
+       "value": "AB型"
+      },
+      {
+       "label": "O型",
+       "value": "O型"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "party_join_date",
+     "name": "入党时间",
+     "comment": "加入党组织的时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "is_recommended_for_graduate_study",
+     "name": "是否保研",
+     "comment": "是否推荐免试攻读研究生",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "has_overseas_study_experience",
+     "name": "是否有留学经历",
+     "comment": "是否有海外留学经历",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "is_color_weakness",
+     "name": "是否色弱",
+     "comment": "是否存在色觉弱",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "has_internship_experience",
+     "name": "是否有实习经历",
+     "comment": "根据实习经历记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_work_experience",
+     "name": "是否有工作经历",
+     "comment": "根据工作经历记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_internship_or_work_experience",
+     "name": "是否有实习或工作经历",
+     "comment": "根据实习和工作经历记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_project_experience",
+     "name": "是否有项目经历",
+     "comment": "根据项目经历记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_award_record",
+     "name": "是否有获奖记录",
+     "comment": "根据获奖经历记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_campus_practice_experience",
+     "name": "是否有校内实践活动",
+     "comment": "根据校园经历记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_patent",
+     "name": "是否有专利",
+     "comment": "根据专利记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "has_publication",
+     "name": "是否有论文",
+     "comment": "根据论文发表记录自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "political_membership_date",
+     "name": "入团/入党时间",
+     "comment": "加入共青团或党组织的时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "archive_location",
+     "name": "档案所在地",
+     "comment": "人事档案所在地区",
+     "virtual": false
+    },
+    {
+     "key": "height",
+     "name": "身高",
+     "comment": "身高(cm)",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "weight",
+     "name": "体重",
+     "comment": "体重(kg)",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "self_introduction",
+     "name": "自我介绍（自我评价）",
+     "comment": "自我介绍（自我评价）",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "personal_advantages",
+     "name": "个人优势",
+     "comment": "个人优势和特长",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "hobbies",
+     "name": "兴趣爱好",
+     "comment": "个人兴趣爱好",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "career_plan",
+     "name": "职业规划",
+     "comment": "应聘成功对未来职业生涯的规划",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "has_overseas_identity",
+     "name": "是否具有境外身份",
+     "comment": "是否具有境外身份",
+     "inputType": "boolean-select",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "job_intention",
+   "name": "求职意向",
+   "type": "single",
+   "fields": [
+    {
+     "key": "target_position",
+     "name": "目标岗位",
+     "comment": "目标岗位",
+     "virtual": false
+    },
+    {
+     "key": "target_industry",
+     "name": "期望行业",
+     "comment": "期望从事的行业",
+     "inputType": "search-select",
+     "virtual": false
+    },
+    {
+     "key": "current_industry",
+     "name": "当前行业",
+     "comment": "当前从事的行业",
+     "inputType": "search-select",
+     "virtual": false
+    },
+    {
+     "key": "preferred_city",
+     "name": "期望城市",
+     "comment": "期望工作城市",
+     "virtual": false
+    },
+    {
+     "key": "expected_salary",
+     "name": "期望薪资",
+     "comment": "期望税前月薪（元）",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "expected_salary_year",
+     "name": "期望年薪",
+     "comment": "期望年薪，仅填写数字",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "current_salary",
+     "name": "当前薪资",
+     "comment": "当前税前月薪（元）",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "availability_date",
+     "name": "预计入职时间",
+     "comment": "预计到岗时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "interview_city",
+     "name": "面试城市",
+     "comment": "可参与面试城市",
+     "virtual": false
+    },
+    {
+     "key": "has_relative_in_target_company",
+     "name": "是否有亲人在当前求职公司",
+     "comment": "是否有亲属在当前应聘的公司任职",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "recruitment_source",
+     "name": "招聘信息来源",
+     "comment": "获取本次招聘信息的渠道",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "内部推荐",
+       "value": "内部推荐"
+      },
+      {
+       "label": "公众号",
+       "value": "公众号"
+      },
+      {
+       "label": "官网",
+       "value": "官网"
+      },
+      {
+       "label": "同学推荐",
+       "value": "同学推荐"
+      },
+      {
+       "label": "招聘平台",
+       "value": "招聘平台"
+      },
+      {
+       "label": "校园宣讲会",
+       "value": "校园宣讲会"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "accepts_adjustment",
+     "name": "是否接受调剂",
+     "comment": "是否接受岗位或城市调剂",
+     "inputType": "boolean-select",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "education",
+   "name": "教育背景",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "school",
+     "name": "学校",
+     "comment": "学校名称",
+     "virtual": false
+    },
+    {
+     "key": "degree",
+     "name": "学历",
+     "comment": "先选择学历层次，再选择对应的专业类别",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "博士研究生",
+       "value": "博士研究生"
+      },
+      {
+       "label": "硕士研究生",
+       "value": "硕士研究生"
+      },
+      {
+       "label": "本科",
+       "value": "本科"
+      },
+      {
+       "label": "专科",
+       "value": "专科"
+      },
+      {
+       "label": "高中",
+       "value": "高中"
+      },
+      {
+       "label": "中专",
+       "value": "中专"
+      },
+      {
+       "label": "初中",
+       "value": "初中"
+      },
+      {
+       "label": "小学",
+       "value": "小学"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "education_status",
+     "name": "学历状态",
+     "comment": "当前教育经历的完成状态",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "在读",
+       "value": "在读"
+      },
+      {
+       "label": "毕业",
+       "value": "毕业"
+      },
+      {
+       "label": "结业",
+       "value": "结业"
+      },
+      {
+       "label": "肄业",
+       "value": "肄业"
+      }
+     ]
+    },
+    {
+     "key": "major",
+     "name": "专业",
+     "comment": "专业名称",
+     "virtual": false
+    },
+    {
+     "key": "major_category",
+     "name": "专业类别",
+     "comment": "选择学历对应的教育部专业目录项",
+     "inputType": "search-select",
+     "virtual": false
+    },
+    {
+     "key": "is_highest_education",
+     "name": "是否最高学历",
+     "comment": "根据全部教育经历的学历层次自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "is_highest_academic_degree",
+     "name": "是否最高学位",
+     "comment": "根据全部教育经历的学位层次自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "academic_degree",
+     "name": "学位",
+     "comment": "具体学位，如学士、硕士、博士",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "学士",
+       "value": "学士"
+      },
+      {
+       "label": "硕士",
+       "value": "硕士"
+      },
+      {
+       "label": "博士",
+       "value": "博士"
+      },
+      {
+       "label": "无学位",
+       "value": "无学位"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "academic_degree_type",
+     "name": "学位类型",
+     "comment": "学术学位或专业学位",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "学术学位",
+       "value": "学术学位"
+      },
+      {
+       "label": "专业学位",
+       "value": "专业学位"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "school_city",
+     "name": "学校城市",
+     "comment": "学校所在城市",
+     "virtual": false
+    },
+    {
+     "key": "start_date",
+     "name": "入学时间",
+     "comment": "入学时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "毕业时间",
+     "comment": "毕业时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "入学时间-毕业时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "education_award_date",
+     "name": "学历授予日期",
+     "comment": "学历证书正式授予或取得日期",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "is_unified_admission",
+     "name": "是否统招",
+     "comment": "是否属于统一招生",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "is_top_up_degree",
+     "name": "是否专升本",
+     "comment": "是否专升本",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "department",
+     "name": "院系",
+     "comment": "院系名称",
+     "virtual": false
+    },
+    {
+     "key": "school_type",
+     "name": "学校类型",
+     "comment": "学校类型",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "985",
+       "value": "985"
+      },
+      {
+       "label": "211",
+       "value": "211"
+      },
+      {
+       "label": "双一流",
+       "value": "双一流"
+      },
+      {
+       "label": "QS前100",
+       "value": "QS前100"
+      },
+      {
+       "label": "QS101-200",
+       "value": "QS101-200"
+      },
+      {
+       "label": "其他海外",
+       "value": "其他海外"
+      },
+      {
+       "label": "普通本科",
+       "value": "普通本科"
+      },
+      {
+       "label": "普通二本",
+       "value": "普通二本"
+      },
+      {
+       "label": "专科",
+       "value": "专科"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "is_first_education",
+     "name": "是否第一学历",
+     "comment": "根据全部高等教育经历中最低的学历层次自动计算",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "study_duration",
+     "name": "学制（年）",
+     "comment": "学制（年）年数，如 2、2.5、4",
+     "virtual": false
+    },
+    {
+     "key": "academic_degree_category",
+     "name": "学位类别",
+     "comment": "学位门类与层级，如理学硕士、工学博士",
+     "inputType": "select",
+     "virtual": false
+    },
+    {
+     "key": "education_mode",
+     "name": "教育方式",
+     "comment": "全日制/非全日制/函授等",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "全日制",
+       "value": "全日制"
+      },
+      {
+       "label": "非全日制",
+       "value": "非全日制"
+      },
+      {
+       "label": "业余",
+       "value": "业余"
+      },
+      {
+       "label": "函授",
+       "value": "函授"
+      },
+      {
+       "label": "成人教育",
+       "value": "成人教育"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "admission_category",
+     "name": "招生类别",
+     "comment": "如统招、单招、专升本、定向等",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "统招",
+       "value": "统招"
+      },
+      {
+       "label": "单招",
+       "value": "单招"
+      },
+      {
+       "label": "专升本",
+       "value": "专升本"
+      },
+      {
+       "label": "定向",
+       "value": "定向"
+      },
+      {
+       "label": "委培",
+       "value": "委培"
+      },
+      {
+       "label": "自主招生",
+       "value": "自主招生"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "gpa",
+     "name": "成绩绩点",
+     "comment": "成绩绩点,1位小数",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "failed_course_count",
+     "name": "挂科数",
+     "comment": "挂科科目数量",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "class_rank",
+     "name": "班级排名",
+     "comment": "填写排名百分比，如前 5% 填写 5",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "major_rank",
+     "name": "专业排名",
+     "comment": "填写排名百分比，如前 5% 填写 5",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "major_person_num",
+     "name": "专业人数",
+     "comment": "专业人数",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "diploma_number",
+     "name": "学历证书编号",
+     "comment": "学历证书编号",
+     "virtual": false
+    },
+    {
+     "key": "degree_certificate_number",
+     "name": "学位证书编号",
+     "comment": "学位证书编号",
+     "virtual": false
+    },
+    {
+     "key": "student_id",
+     "name": "学号",
+     "comment": "在校学号",
+     "virtual": false
+    },
+    {
+     "key": "advisor_name",
+     "name": "导师姓名",
+     "comment": "导师姓名",
+     "virtual": false
+    },
+    {
+     "key": "lab_name",
+     "name": "实验室名称",
+     "comment": "所在实验室名称",
+     "virtual": false
+    },
+    {
+     "key": "is_national_key_lab",
+     "name": "是否国家重点实验室",
+     "comment": "是否为国家重点实验室",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "是",
+       "value": "是"
+      },
+      {
+       "label": "否",
+       "value": "否"
+      }
+     ]
+    },
+    {
+     "key": "is_joint_training",
+     "name": "是否联合培养",
+     "comment": "是否属于联合培养项目",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "是",
+       "value": "是"
+      },
+      {
+       "label": "否",
+       "value": "否"
+      }
+     ]
+    },
+    {
+     "key": "counselor_name",
+     "name": "辅导员姓名",
+     "comment": "辅导员姓名",
+     "virtual": false
+    },
+    {
+     "key": "counselor_contact",
+     "name": "辅导员联系方式",
+     "comment": "辅导员联系方式",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "is_overseas_school",
+     "name": "是否海外学校/是否留学",
+     "comment": "是否海外学校/是否留学",
+     "inputType": "boolean-select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "是",
+       "value": "true"
+      },
+      {
+       "label": "否",
+       "value": "false"
+      }
+     ]
+    },
+    {
+     "key": "description",
+     "name": "教育描述",
+     "comment": "教育经历描述",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "major_description",
+     "name": "专业描述",
+     "comment": "专业方向描述",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "major_courses",
+     "name": "专业课程",
+     "comment": "专业课程/主修课程",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "research_focus",
+     "name": "研究方向",
+     "comment": "研究方向",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "graduation_thesis",
+     "name": "毕业论文",
+     "comment": "毕业论文",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "internships",
+   "name": "实习经历",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "company",
+     "name": "实习公司",
+     "comment": "实习公司名称",
+     "virtual": false
+    },
+    {
+     "key": "company_size",
+     "name": "公司规模",
+     "comment": "公司员工人数规模",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "1-20 人",
+       "value": "1-20 人"
+      },
+      {
+       "label": "21-99 人",
+       "value": "21-99 人"
+      },
+      {
+       "label": "100-499 人",
+       "value": "100-499 人"
+      },
+      {
+       "label": "500-999 人",
+       "value": "500-999 人"
+      },
+      {
+       "label": "1000-9999 人",
+       "value": "1000-9999 人"
+      },
+      {
+       "label": "10000 人以上",
+       "value": "10000 人以上"
+      }
+     ]
+    },
+    {
+     "key": "is_overseas_experience",
+     "name": "是否海外经历",
+     "comment": "该实习经历是否发生在海外",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "position",
+     "name": "实习职位",
+     "comment": "实习职位名称",
+     "virtual": false
+    },
+    {
+     "key": "department",
+     "name": "部门",
+     "comment": "所属部门",
+     "virtual": false
+    },
+    {
+     "key": "start_date",
+     "name": "开始时间",
+     "comment": "实习开始时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "结束时间",
+     "comment": "实习结束时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "实习开始时间-实习结束时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "实习描述",
+     "comment": "实习工作内容",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "industry",
+     "name": "所属行业",
+     "comment": "实习所在行业",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "互联网/IT",
+       "value": "互联网/IT"
+      },
+      {
+       "label": "金融",
+       "value": "金融"
+      },
+      {
+       "label": "制造业",
+       "value": "制造业"
+      },
+      {
+       "label": "建筑/房地产",
+       "value": "建筑/房地产"
+      },
+      {
+       "label": "教育/培训",
+       "value": "教育/培训"
+      },
+      {
+       "label": "医疗/医药",
+       "value": "医疗/医药"
+      },
+      {
+       "label": "消费品/零售",
+       "value": "消费品/零售"
+      },
+      {
+       "label": "物流/交通",
+       "value": "物流/交通"
+      },
+      {
+       "label": "能源/化工",
+       "value": "能源/化工"
+      },
+      {
+       "label": "政府/公共事业",
+       "value": "政府/公共事业"
+      },
+      {
+       "label": "文化/传媒",
+       "value": "文化/传媒"
+      },
+      {
+       "label": "专业服务",
+       "value": "专业服务"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "employment_nature",
+     "name": "用工性质",
+     "comment": "如实习、兼职、外包等",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "实习",
+       "value": "实习"
+      },
+      {
+       "label": "兼职",
+       "value": "兼职"
+      },
+      {
+       "label": "外包",
+       "value": "外包"
+      },
+      {
+       "label": "合同制",
+       "value": "合同制"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "salary_year",
+     "name": "职位年薪",
+     "comment": "实习职位年薪",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "departure_reason",
+     "name": "离职原因",
+     "comment": "实习离职原因",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "address",
+     "name": "实习地址",
+     "comment": "实习所在地区",
+     "virtual": false
+    },
+    {
+     "key": "reference_name",
+     "name": "证明人姓名",
+     "comment": "实习证明人",
+     "virtual": false
+    },
+    {
+     "key": "reference_contact",
+     "name": "证明人联系方式",
+     "comment": "证明人联系方式",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "reference_title",
+     "name": "证明人职位",
+     "comment": "证明人职位",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "projects",
+   "name": "项目经历",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "name",
+     "name": "项目名称",
+     "comment": "项目名称",
+     "virtual": false
+    },
+    {
+     "key": "team_size",
+     "name": "团队规模",
+     "comment": "项目参与团队人数规模",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "1-5 人",
+       "value": "1-5 人"
+      },
+      {
+       "label": "6-10 人",
+       "value": "6-10 人"
+      },
+      {
+       "label": "11-20 人",
+       "value": "11-20 人"
+      },
+      {
+       "label": "21-50 人",
+       "value": "21-50 人"
+      },
+      {
+       "label": "51-100 人",
+       "value": "51-100 人"
+      },
+      {
+       "label": "100 人以上",
+       "value": "100 人以上"
+      }
+     ]
+    },
+    {
+     "key": "is_overseas_experience",
+     "name": "是否海外经历",
+     "comment": "该项目经历是否发生在海外",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "role",
+     "name": "项目职务",
+     "comment": "项目中的角色或职务",
+     "virtual": false
+    },
+    {
+     "key": "start_date",
+     "name": "开始时间",
+     "comment": "项目开始时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "结束时间",
+     "comment": "项目结束时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "项目开始时间-项目结束时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "项目描述",
+     "comment": "项目详细描述",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "responsibilities",
+     "name": "项目职责",
+     "comment": "项目职责与贡献",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "project_result",
+     "name": "项目成果",
+     "comment": "项目交付结果与量化成果",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "project_link",
+     "name": "项目链接",
+     "comment": "项目在线链接",
+     "virtual": false
+    },
+    {
+     "key": "practice_method",
+     "name": "实践方式",
+     "comment": "项目实践方式",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "课程设计",
+       "value": "课程设计"
+      },
+      {
+       "label": "科研实践",
+       "value": "科研实践"
+      },
+      {
+       "label": "企业项目",
+       "value": "企业项目"
+      },
+      {
+       "label": "个人项目",
+       "value": "个人项目"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "address",
+     "name": "项目地址",
+     "comment": "项目所在地区",
+     "virtual": false
+    },
+    {
+     "key": "reference_name",
+     "name": "证明人姓名",
+     "comment": "项目证明人姓名",
+     "virtual": false
+    },
+    {
+     "key": "reference_contact",
+     "name": "证明人联系方式",
+     "comment": "项目证明人联系方式",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "reference_title",
+     "name": "证明人职位",
+     "comment": "项目证明人职位",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "cadre_experiences",
+   "name": "校园经历",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "organization",
+     "name": "组织名称",
+     "comment": "任职组织",
+     "virtual": false
+    },
+    {
+     "key": "level",
+     "name": "级别",
+     "comment": "校园组织所属级别",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "学校级",
+       "value": "学校级"
+      },
+      {
+       "label": "院系级",
+       "value": "院系级"
+      },
+      {
+       "label": "班级",
+       "value": "班级"
+      },
+      {
+       "label": "社团级",
+       "value": "社团级"
+      }
+     ]
+    },
+    {
+     "key": "position",
+     "name": "职位",
+     "comment": "担任职务",
+     "virtual": false
+    },
+    {
+     "key": "start_date",
+     "name": "开始时间",
+     "comment": "任职开始时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "结束时间",
+     "comment": "任职结束时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "任职开始时间-任职结束时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "work_content",
+     "name": "工作内容",
+     "comment": "主要工作内容",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "personal_responsibility",
+     "name": "本人职责",
+     "comment": "个人职责与成果",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "work_experience",
+   "name": "工作经历",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "company",
+     "name": "公司",
+     "comment": "公司名称",
+     "virtual": false
+    },
+    {
+     "key": "company_size",
+     "name": "公司规模",
+     "comment": "公司员工人数规模",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "1-20 人",
+       "value": "1-20 人"
+      },
+      {
+       "label": "21-99 人",
+       "value": "21-99 人"
+      },
+      {
+       "label": "100-499 人",
+       "value": "100-499 人"
+      },
+      {
+       "label": "500-999 人",
+       "value": "500-999 人"
+      },
+      {
+       "label": "1000-9999 人",
+       "value": "1000-9999 人"
+      },
+      {
+       "label": "10000 人以上",
+       "value": "10000 人以上"
+      }
+     ]
+    },
+    {
+     "key": "is_overseas_experience",
+     "name": "是否海外经历",
+     "comment": "该工作经历是否发生在海外",
+     "inputType": "boolean-select",
+     "virtual": false
+    },
+    {
+     "key": "position",
+     "name": "职位",
+     "comment": "职位名称",
+     "virtual": false
+    },
+    {
+     "key": "department",
+     "name": "部门",
+     "comment": "所属部门",
+     "virtual": false
+    },
+    {
+     "key": "target_city",
+     "name": "工作城市",
+     "comment": "工作城市",
+     "virtual": false
+    },
+    {
+     "key": "start_date",
+     "name": "开始时间",
+     "comment": "入职时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "结束时间",
+     "comment": "离职时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "开始时间-结束时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "工作描述",
+     "comment": "工作内容描述",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "industry",
+     "name": "工作行业",
+     "comment": "所属行业",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "互联网/IT",
+       "value": "互联网/IT"
+      },
+      {
+       "label": "金融",
+       "value": "金融"
+      },
+      {
+       "label": "制造业",
+       "value": "制造业"
+      },
+      {
+       "label": "建筑/房地产",
+       "value": "建筑/房地产"
+      },
+      {
+       "label": "教育/培训",
+       "value": "教育/培训"
+      },
+      {
+       "label": "医疗/医药",
+       "value": "医疗/医药"
+      },
+      {
+       "label": "消费品/零售",
+       "value": "消费品/零售"
+      },
+      {
+       "label": "物流/交通",
+       "value": "物流/交通"
+      },
+      {
+       "label": "能源/化工",
+       "value": "能源/化工"
+      },
+      {
+       "label": "政府/公共事业",
+       "value": "政府/公共事业"
+      },
+      {
+       "label": "文化/传媒",
+       "value": "文化/传媒"
+      },
+      {
+       "label": "专业服务",
+       "value": "专业服务"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "employment_nature",
+     "name": "用工性质",
+     "comment": "如正式、派遣、外包、合同制等",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "正式员工",
+       "value": "正式员工"
+      },
+      {
+       "label": "合同制",
+       "value": "合同制"
+      },
+      {
+       "label": "劳务派遣",
+       "value": "劳务派遣"
+      },
+      {
+       "label": "外包",
+       "value": "外包"
+      },
+      {
+       "label": "实习",
+       "value": "实习"
+      },
+      {
+       "label": "兼职",
+       "value": "兼职"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "salary",
+     "name": "月薪",
+     "comment": "月薪收入",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "salary_year",
+     "name": "年薪薪资",
+     "comment": "年薪收入",
+     "inputType": "number",
+     "virtual": false
+    },
+    {
+     "key": "reference_name",
+     "name": "证明人姓名",
+     "comment": "推荐人或证明人姓名",
+     "virtual": false
+    },
+    {
+     "key": "reference_contact",
+     "name": "证明人联系方式",
+     "comment": "推荐人联系方式",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "reference_title",
+     "name": "证明人职位",
+     "comment": "推荐人职位",
+     "virtual": false
+    },
+    {
+     "key": "departure_reason",
+     "name": "离职原因",
+     "comment": "离职原因",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "social_practices",
+   "name": "社会实践",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "organization",
+     "name": "实践单位",
+     "comment": "社会实践单位",
+     "virtual": false
+    },
+    {
+     "key": "position",
+     "name": "实践岗位/身份",
+     "comment": "实践期间担任的岗位或身份",
+     "virtual": false
+    },
+    {
+     "key": "start_date",
+     "name": "开始时间",
+     "comment": "实践开始时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "结束时间",
+     "comment": "实践结束时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "实践开始时间-实践结束时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "实践内容",
+     "comment": "社会实践内容",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "skills",
+   "name": "技能专长",
+   "type": "single",
+   "fields": [
+    {
+     "key": "technical",
+     "name": "技术技能",
+     "comment": "专业技术技能",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "language",
+     "name": "语言能力",
+     "comment": "掌握的语言",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "software",
+     "name": "软件技能",
+     "comment": "软件使用技能",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "certificate",
+     "name": "证书认证",
+     "comment": "获得的证书",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "soft",
+     "name": "软技能",
+     "comment": "软技能和沟通能力",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "certificate",
+   "name": "证书",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "certificate_name",
+     "name": "资质证书名称",
+     "comment": "资质证书名称",
+     "virtual": false
+    },
+    {
+     "key": "certificate_type",
+     "name": "资质证书类型",
+     "comment": "例如执业资格、职业资格",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "执业资格证书",
+       "value": "执业资格证书"
+      },
+      {
+       "label": "职业资格证书",
+       "value": "职业资格证书"
+      },
+      {
+       "label": "岗位资格证书",
+       "value": "岗位资格证书"
+      },
+      {
+       "label": "行业类资质证书",
+       "value": "行业类资质证书"
+      },
+      {
+       "label": "其他资质证书",
+       "value": "其他资质证书"
+      }
+     ]
+    },
+    {
+     "key": "certificate_date",
+     "name": "证书获取时间",
+     "comment": "证书获取时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "certificate_id",
+     "name": "证书编号",
+     "comment": "证书编号",
+     "virtual": false
+    },
+    {
+     "key": "certicate_department",
+     "name": "证书颁发机构",
+     "comment": "证书颁发机构",
+     "virtual": false
+    },
+    {
+     "key": "certicate_score",
+     "name": "证书成绩",
+     "comment": "证书成绩",
+     "virtual": false
+    },
+    {
+     "key": "certicate_validdate",
+     "name": "证书有效期",
+     "comment": "证书有效期",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "certicate_description",
+     "name": "证书描述",
+     "comment": "证书描述",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "language_skills",
+   "name": "外语能力",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "language_type",
+     "name": "语言种类",
+     "comment": "语言种类",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "英语",
+       "value": "英语"
+      },
+      {
+       "label": "日语",
+       "value": "日语"
+      },
+      {
+       "label": "韩语",
+       "value": "韩语"
+      },
+      {
+       "label": "法语",
+       "value": "法语"
+      },
+      {
+       "label": "德语",
+       "value": "德语"
+      },
+      {
+       "label": "西班牙语",
+       "value": "西班牙语"
+      },
+      {
+       "label": "俄语",
+       "value": "俄语"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "proficiency_level",
+     "name": "掌握程度",
+     "comment": "总体掌握程度",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "入门",
+       "value": "入门"
+      },
+      {
+       "label": "一般",
+       "value": "一般"
+      },
+      {
+       "label": "良好",
+       "value": "良好"
+      },
+      {
+       "label": "熟练",
+       "value": "熟练"
+      },
+      {
+       "label": "精通",
+       "value": "精通"
+      }
+     ]
+    },
+    {
+     "key": "certificate_name",
+     "name": "证书名称",
+     "comment": "证书名称",
+     "virtual": false
+    },
+    {
+     "key": "certificate_score",
+     "name": "成绩",
+     "comment": "考试成绩或级别",
+     "virtual": false
+    },
+    {
+     "key": "listening_speaking",
+     "name": "听说能力",
+     "comment": "听说能力",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "入门",
+       "value": "入门"
+      },
+      {
+       "label": "一般",
+       "value": "一般"
+      },
+      {
+       "label": "良好",
+       "value": "良好"
+      },
+      {
+       "label": "熟练",
+       "value": "熟练"
+      },
+      {
+       "label": "精通",
+       "value": "精通"
+      }
+     ]
+    },
+    {
+     "key": "reading_writing",
+     "name": "读写能力",
+     "comment": "读写能力",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "入门",
+       "value": "入门"
+      },
+      {
+       "label": "一般",
+       "value": "一般"
+      },
+      {
+       "label": "良好",
+       "value": "良好"
+      },
+      {
+       "label": "熟练",
+       "value": "熟练"
+      },
+      {
+       "label": "精通",
+       "value": "精通"
+      }
+     ]
+    },
+    {
+     "key": "acquired_at",
+     "name": "获得时间",
+     "comment": "考试或获得日期",
+     "inputType": "date",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "family_relations",
+   "name": "家庭情况",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "name",
+     "name": "姓名",
+     "comment": "家庭成员姓名",
+     "virtual": false
+    },
+    {
+     "key": "relation",
+     "name": "关系/关系类型",
+     "comment": "与本人关系/关系类型",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "父亲",
+       "value": "父亲"
+      },
+      {
+       "label": "母亲",
+       "value": "母亲"
+      },
+      {
+       "label": "配偶",
+       "value": "配偶"
+      },
+      {
+       "label": "兄弟",
+       "value": "兄弟"
+      },
+      {
+       "label": "姐妹",
+       "value": "姐妹"
+      },
+      {
+       "label": "子女",
+       "value": "子女"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "phone",
+     "name": "联系电话",
+     "comment": "联系电话",
+     "inputType": "tel",
+     "virtual": false
+    },
+    {
+     "key": "id_card",
+     "name": "身份证号",
+     "comment": "家庭成员身份证号码",
+     "virtual": false
+    },
+    {
+     "key": "company",
+     "name": "工作单位",
+     "comment": "所在单位",
+     "virtual": false
+    },
+    {
+     "key": "position",
+     "name": "职位",
+     "comment": "职务",
+     "virtual": false
+    },
+    {
+     "key": "address",
+     "name": "联系地址",
+     "comment": "居住/联系地区",
+     "virtual": false
+    },
+    {
+     "key": "birth_date",
+     "name": "出生日期",
+     "comment": "出生日期",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "age",
+     "name": "年龄",
+     "comment": "根据出生日期自动计算",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "gender",
+     "name": "性别",
+     "comment": "家庭成员性别",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "男",
+       "value": "男"
+      },
+      {
+       "label": "女",
+       "value": "女"
+      }
+     ]
+    },
+    {
+     "key": "education_level",
+     "name": "教育程度",
+     "comment": "家庭成员最高教育程度",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "小学及以下",
+       "value": "小学及以下"
+      },
+      {
+       "label": "初中",
+       "value": "初中"
+      },
+      {
+       "label": "高中/中专",
+       "value": "高中/中专"
+      },
+      {
+       "label": "专科",
+       "value": "专科"
+      },
+      {
+       "label": "本科",
+       "value": "本科"
+      },
+      {
+       "label": "硕士研究生",
+       "value": "硕士研究生"
+      },
+      {
+       "label": "博士研究生",
+       "value": "博士研究生"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "ethnicity",
+     "name": "民族",
+     "comment": "家庭成员民族",
+     "virtual": false
+    },
+    {
+     "key": "has_relative_in_target_company",
+     "name": "是否在当前单位任职",
+     "comment": "复用求职意向中用户填写的是否有亲人在当前求职公司",
+     "inputType": "readonly",
+     "virtual": true
+    },
+    {
+     "key": "political_status",
+     "name": "政治面貌",
+     "comment": "政治面貌",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "中共党员",
+       "value": "中共党员"
+      },
+      {
+       "label": "中共预备党员",
+       "value": "中共预备党员"
+      },
+      {
+       "label": "共青团员",
+       "value": "共青团员"
+      },
+      {
+       "label": "群众",
+       "value": "群众"
+      },
+      {
+       "label": "民主党派",
+       "value": "民主党派"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "awards",
+   "name": "获奖经历",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "name",
+     "name": "奖项名称",
+     "comment": "获得的奖项名称",
+     "virtual": false
+    },
+    {
+     "key": "level",
+     "name": "奖项级别",
+     "comment": "奖项级别",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "国际级",
+       "value": "国际级"
+      },
+      {
+       "label": "国家级",
+       "value": "国家级"
+      },
+      {
+       "label": "省级",
+       "value": "省级"
+      },
+      {
+       "label": "市级",
+       "value": "市级"
+      },
+      {
+       "label": "校级",
+       "value": "校级"
+      },
+      {
+       "label": "院级",
+       "value": "院级"
+      },
+      {
+       "label": "企业级",
+       "value": "企业级"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "award_level",
+     "name": "奖励等级",
+     "comment": "奖励等级(一二三等特等优秀奖其他)",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "特等奖",
+       "value": "特等奖"
+      },
+      {
+       "label": "一等奖",
+       "value": "一等奖"
+      },
+      {
+       "label": "二等奖",
+       "value": "二等奖"
+      },
+      {
+       "label": "三等奖",
+       "value": "三等奖"
+      },
+      {
+       "label": "优秀奖",
+       "value": "优秀奖"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "award_type",
+     "name": "奖励类型",
+     "comment": "奖励类型(个人、团体)",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "个人",
+       "value": "个人"
+      },
+      {
+       "label": "团体",
+       "value": "团体"
+      }
+     ]
+    },
+    {
+     "key": "organization",
+     "name": "颁发机构",
+     "comment": "颁发奖项的机构",
+     "virtual": false
+    },
+    {
+     "key": "date",
+     "name": "获奖时间",
+     "comment": "获奖时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "end_date",
+     "name": "结束时间",
+     "comment": "获奖结束时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "date_range",
+     "name": "起止时间",
+     "comment": "获奖时间-结束时间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "获奖描述",
+     "comment": "获奖详细描述",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "patents",
+   "name": "专利信息",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "title",
+     "name": "专利名称",
+     "comment": "专利标题",
+     "virtual": false
+    },
+    {
+     "key": "patent_number",
+     "name": "专利号",
+     "comment": "专利申请号或授权号",
+     "virtual": false
+    },
+    {
+     "key": "status",
+     "name": "专利状态",
+     "comment": "专利当前状态",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "已授权",
+       "value": "已授权"
+      },
+      {
+       "label": "申请中",
+       "value": "申请中"
+      },
+      {
+       "label": "公开",
+       "value": "公开"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "applicant_date",
+     "name": "申请日期",
+     "comment": "专利申请日期",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "inventors",
+     "name": "发明人",
+     "comment": "专利发明人",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "专利描述",
+     "comment": "专利详细描述",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "publications",
+   "name": "论文发表",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "title",
+     "name": "论文标题",
+     "comment": "论文标题",
+     "virtual": false
+    },
+    {
+     "key": "journal",
+     "name": "发表期刊",
+     "comment": "发表期刊或会议",
+     "virtual": false
+    },
+    {
+     "key": "authors",
+     "name": "作者",
+     "comment": "论文作者",
+     "virtual": false
+    },
+    {
+     "key": "journal_level",
+     "name": "刊物等级",
+     "comment": "论文或期刊的刊物等级",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "SCI",
+       "value": "SCI"
+      },
+      {
+       "label": "SSCI",
+       "value": "SSCI"
+      },
+      {
+       "label": "EI",
+       "value": "EI"
+      },
+      {
+       "label": "CSSCI",
+       "value": "CSSCI"
+      },
+      {
+       "label": "北大核心",
+       "value": "北大核心"
+      },
+      {
+       "label": "普通期刊",
+       "value": "普通期刊"
+      },
+      {
+       "label": "会议论文",
+       "value": "会议论文"
+      },
+      {
+       "label": "其他",
+       "value": "其他"
+      }
+     ]
+    },
+    {
+     "key": "author_order",
+     "name": "作者顺序",
+     "comment": "论文中的作者排序或作者身份",
+     "inputType": "select",
+     "virtual": false,
+     "options": [
+      {
+       "label": "第一作者",
+       "value": "第一作者"
+      },
+      {
+       "label": "共同第一作者",
+       "value": "共同第一作者"
+      },
+      {
+       "label": "第二作者",
+       "value": "第二作者"
+      },
+      {
+       "label": "第三作者",
+       "value": "第三作者"
+      },
+      {
+       "label": "第四作者及以后",
+       "value": "第四作者及以后"
+      },
+      {
+       "label": "通讯作者",
+       "value": "通讯作者"
+      }
+     ]
+    },
+    {
+     "key": "publish_date",
+     "name": "发表时间",
+     "comment": "论文发表时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "doi",
+     "name": "DOI号",
+     "comment": "数字对象识别码",
+     "virtual": false
+    },
+    {
+     "key": "paper_url",
+     "name": "论文链接",
+     "comment": "论文原文、期刊或 DOI 页面链接",
+     "virtual": false
+    },
+    {
+     "key": "description",
+     "name": "论文摘要",
+     "comment": "论文摘要或论文详情描述",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "journal_issue",
+     "name": "期刊卷期",
+     "comment": "期刊年度、卷号或期次",
+     "virtual": false
+    },
+    {
+     "key": "impact_factor",
+     "name": "影响因子",
+     "comment": "论文发表期刊的影响因子",
+     "inputType": "number",
+     "virtual": false
+    }
+   ]
+  },
+  {
+   "key": "training_experiences",
+   "name": "培训经历",
+   "type": "collection",
+   "fields": [
+    {
+     "key": "trainingName",
+     "name": "培训名称/类型",
+     "comment": "培训名称/类型",
+     "virtual": false
+    },
+    {
+     "key": "startDate",
+     "name": "开始时间",
+     "comment": "开始时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "endDate",
+     "name": "结束时间",
+     "comment": "结束时间",
+     "inputType": "date",
+     "virtual": false
+    },
+    {
+     "key": "trainingDate",
+     "name": "培训时间区间",
+     "comment": "培训时间区间",
+     "inputType": "readonly",
+     "virtual": false
+    },
+    {
+     "key": "trainingInstitution",
+     "name": "培训机构",
+     "comment": "培训机构",
+     "virtual": false
+    },
+    {
+     "key": "trainingOutcome",
+     "name": "培训收获",
+     "comment": "培训收获",
+     "inputType": "textarea",
+     "virtual": false
+    },
+    {
+     "key": "trainingContent",
+     "name": "培训内容",
+     "comment": "培训内容",
+     "inputType": "textarea",
+     "virtual": false
+    }
+   ]
+  }
+ ]
+}
